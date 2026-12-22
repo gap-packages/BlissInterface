@@ -52,7 +52,7 @@
 
 #! @Description
 #!   The coloured graph <C>G</C> has vertices <C>[1..n]</C>. 
-#!   If <A>isdirected</A> is <C>true</C> the <C>G</C> is directed. 
+#!   If <A>isdirected</A> is <C>true</C> then <C>G</C> is directed. 
 #!   The edges of <C>G</C> are given by <A>outneigh</A>, which is a list 
 #!   <C>[N_1,...,N_n]</C>, such that <C>N_i</C> is the list of (out)neighbors 
 #!   of the vertex <C>i</C>. Duplicate edges between vertices and loops are ignored.
@@ -98,7 +98,7 @@ DeclareGlobalFunction( "BlissBipartiteCanonicalLabeling" );
 #! 
 #! Using the point-line graph $\Gamma$ of the Fano plane $PG(2,2)$, we can compute its
 #! collineation group $PSL(3,2)$. By colouring the vertices of $\Gamma$, we get
-#! stabilizers of points and/or line.
+#! stabilizers of points and/or lines.
 #! 
 #! @BeginExampleSession
 #! gap> LoadPackage( "BlissInterface", false );
@@ -148,7 +148,7 @@ DeclareGlobalFunction( "BlissBipartiteCanonicalLabeling" );
 #! [ [ 1, 4, 2 ], [ 3, 6, 5, 7 ], [ 8 ], [ 9, 13, 10, 11, 14, 12 ] ]
 #! @EndExampleSession
 #! 
-#! The automorphism group of the Petersen graphy is isomorphic to $S_5$. 
+#! The automorphism group of the Petersen graph is isomorphic to $S_5$. 
 #! The automorphisms preserving two disjoint 5-cycles form a dihedral group 
 #! of order 10.
 #! 
