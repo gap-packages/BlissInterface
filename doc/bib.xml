@@ -12,7 +12,7 @@
   </author>
   <title><C>Digraphs</C>, Graphs, digraphs, and multidigraphs in GAP,
          <C>V</C>ersion 0.15.2</title>
-  <howpublished><URL>https://gap-packages.github.io/Digraphs</URL></howpublished>
+  <howpublished><URL>https://digraphs.github.io/Digraphs</URL></howpublished>
   <month>Apr</month>
   <year>2019</year>
   <note>GAP package</note>
@@ -67,6 +67,7 @@
   <publisher>Society for Industrial and Applied Mathematics</publisher>
   <location>New Orleans, Louisiana</location>
   <url>http://dl.acm.org/citation.cfm?id=2791188.2791201</url>
+  <doi>10.1137/1.9781611972870.13</doi>
   <other type="acmid">2791201</other>
   <other type="numpages">15</other>
 </inproceedings></entry>
